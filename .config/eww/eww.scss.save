@@ -1,0 +1,43 @@
+@import "colors.scss";
+* {
+  all: unset;
+}
+
+  window {
+    color: $c4;
+
+    & > * {
+      margin: 3px;
+    }
+  }
+
+  .timer{
+    background: rgba($bg, 0.3);
+    border-radius: 20px;
+    border-style: solid;
+    border-width: 2px;
+    border: 8px double $c6;
+    padding: 50px 0px;
+    font-size: xx-large;
+    font-weight: bold;
+    text-shadow: 3px 4px 8px rgba($c6,0.8);
+  }
+
+.hour {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 80px;
+  font-weight: 600;
+  color: #d8e3d2;
+
+//    text-shadow:
+//   0 0 5px rgba(0,0,0,0.3),
+//    0 0 5px rgba(0,0,0,0.3);
+}
+
+.date {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 20px;
+  color: rgba(216, 227, 210, 0.7);
+}
+
+Ч

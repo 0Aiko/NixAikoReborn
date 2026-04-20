@@ -1,0 +1,35 @@
+[window]
+opacity = 0.9
+padding = { x = 10, y = 10 }
+
+[colors.primary]
+background = "#1a1c1b"   # тёмно-серый с лёгким зелёным подтоном
+foreground = "#d8e3d2"   # туман
+
+[colors.cursor]
+text = "#1a1c1b"
+cursor = "#a7c4a0"
+
+[colors.selection]
+text = "#1a1c1b"
+background = "#6f8f6b"
+
+[colors.normal]
+black   = "#1a1c1b"
+red     = "#7a5f5f"
+green   = "#7fa87c"
+yellow  = "#a3b18a"
+blue    = "#6b7f8d"
+magenta = "#8a9ea6"
+cyan    = "#9ac2b8"
+white   = "#d8e3d2"
+
+[colors.bright]
+black   = "#2a2d2b"
+red     = "#8f6f6f"
+green   = "#9ac2b8"
+yellow  = "#b7c9a8"
+blue    = "#7a929f"
+magenta = "#a3bfb8"
+cyan    = "#b8e0d2"
+white   = "#ecf3ea"
